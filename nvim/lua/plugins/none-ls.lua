@@ -38,7 +38,7 @@ return {
 				}),
 				-- C++
 				null_ls.builtins.formatting.clang_format.with({
-					extra_args = { "--style=Google" },
+					extra_args = { "--style={BasedOnStyle: Google, IndentWidth: 4}" },
 				}),
 				-- require("none-ls.diagnostics.cpplint"),
 				-- GO
